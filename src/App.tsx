@@ -26,7 +26,8 @@ export default function SelectionSortGameCanvas() {
   const [musicMuted, setMusicMuted] = useState(false);
 
   const [videoReady, setVideoReady] = useState(false);
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const timerRef = useRef<number | null>(null);
+
 
   useEffect(() => {
     const img = new Image();
